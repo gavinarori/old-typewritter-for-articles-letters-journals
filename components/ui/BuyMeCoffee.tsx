@@ -1,5 +1,5 @@
 const PAGE = "arorigavin";
-const GITHUB_REPO = "gavinarori"; // Replace with your repository URL
+const GITHUB_REPO = "gavinarori/old-typewritter-for-articles-letters-journals"; // Replace with your repository URL
 
 export function BuyMeCoffee({ className = "" }: { className?: string }) {
   return (
